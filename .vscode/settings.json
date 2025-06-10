@@ -1,0 +1,69 @@
+// my_rails_project/.vscode/settings.json
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "files.associations": {
+    "*.erb": "erb"
+  },
+  "emmet.includeLanguages": {
+    "erb": "html"
+  },
+  "tailwindCSS.includeLanguages": {
+    "erb": "html"
+  },
+  "tailwindCSS.emmetCompletions": true,
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "ruby.format": true,
+  "ruby.lint": {
+    "rubocop": true
+  },
+  "ruby.useLanguageServer": true,
+  "ruby.intellisense": "rubyLocate",
+  "workbench.colorTheme": "Default Dark+",
+  "editor.semanticHighlighting.enabled": true,
+  "editor.tokenColorCustomizations": {
+    "[Default Dark+]": {
+      "textMateRules": [
+        {
+          "scope": "source.ruby.erb",
+          "settings": {
+            "foreground": "#d4d4d4"
+          }
+        },
+        {
+          "scope": "keyword.control.ruby",
+          "settings": {
+            "foreground": "#C586C0"
+          }
+        },
+        {
+          "scope": "string.quoted.double.ruby",
+          "settings": {
+            "foreground": "#CE9178"
+          }
+        },
+        {
+          "scope": "constant.numeric.ruby",
+          "settings": {
+            "foreground": "#B5CEA8"
+          }
+        },
+        {
+          "scope": "variable.other.constant.ruby",
+          "settings": {
+            "foreground": "#4FC1FF"
+          }
+        },
+        {
+          "scope": "entity.name.function.ruby",
+          "settings": {
+            "foreground": "#DCDCAA"
+          }
+        }
+      ]
+    }
+  }
+}

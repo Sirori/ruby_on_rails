@@ -1,0 +1,20 @@
+<div class="max-w-md mx-auto container p-4">
+<h2 class="mb-4 text-2xl font-bold">Edit Posts</h2>
+
+<%= form_with model: @post, id: "post-form", class: "max-w-md mx-auto border rounded p-4" do |form| %>
+<div class="mb-4">
+  <%= form.label :nickname, class: "block mb-2 font-semibold" %> <%= form.text_field :nickname, id: "post-nickname", class: "w-full p-4 border rounded", style: "border-color: #ccc;" %>
+</div>
+
+<div class="mb-4">
+  <%= form.label :title, class: "block mb-2 font-semibold" %> <%= form.text_field :title, id: "post-title", class: "w-full p-4 border rounded", style: "border-color: #ccc;" %>
+</div>
+
+<div class="mb-4"><%= form.label :body, class: "block mb-2 font-semibold" %> <%= form.text_area :body, id: "post-body", class: "w-full p-4 border rounded", style: "border-color: #ccc;" %></div>
+
+<div style="display: flex; gap: 10px;">
+  <div class="justify-center cursor-pointer bg-blue-500 text-white hover:bg-blue-600 font-bold py-2 px-4 rounded" style="width: fit-content;"><%= form.submit "수정하기" %></div>
+  <%= link_to "목록으로", posts_path, class: "bg-gray-500 text-white hover:bg-gray-600 font-bold py-2 px-4 rounded ml-4" %>
+</div>
+<% end %>
+</div>

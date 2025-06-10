@@ -1,0 +1,53 @@
+<div class="container mx-auto max-w-md p-4">
+  <h2 class="mb-4 text-2xl font-bold">Create Posts</h2>
+
+  <%= form_with model: @post, url: create_post_path, method: :post, id: "post-form", class: "max-w-md mx-auto border
+  rounded p-4" do |form| %>
+  <div class="mb-4">
+    <%= form.label :nickname, class: "block mb-2 font-semibold" %> <%= form.text_field :nickname, id: "post-nickname",
+    class: "w-full p-4 border rounded", style: "border-color: #ccc;", required: true %>
+  </div>
+
+  <div class="mb-4">
+    <%= form.label :title, class: "block mb-2 font-semibold" %> <%= form.text_field :title, id: "post-title", class:
+    "w-full p-4 border rounded", style: "border-color: #ccc;", required: true %>
+  </div>
+
+  <div class="mb-4">
+    <%= form.label :body, class: "block mb-2 font-semibold" %> <%= form.text_area :body, id: "post-body", class: "w-full
+    p-4 border rounded", style: "border-color: #ccc;", required: true %>
+  </div>
+
+  <div style="display: flex; gap: 10px">
+    <div
+      class="cursor-pointer justify-center rounded bg-blue-500 px-4 py-2 font-bold text-white hover:bg-blue-600"
+      style="width: fit-content">
+      <%= form.submit "작성하기", id: "submit-button" %>
+    </div>
+    <%= link_to "목록으로", posts_path, class: "bg-gray-500 text-white hover:bg-gray-600 font-bold py-2 px-4 rounded
+    ml-4" %>
+  </div>
+  <% end %>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('post-form');
+    const submitButton = document.getElementById('submit-button');
+
+    submitButton.addEventListener('click', function (event) {
+      event.preventDefault();
+
+      const nickname = document.getElementById('post-nickname').value.trim();
+      const title = document.getElementById('post-title').value.trim();
+      const body = document.getElementById('post-body').value.trim();
+
+      if (!nickname || !title || !body) {
+        alert('닉네임, 제목, 내용을 모두 입력해주세요.');
+        return false;
+      }
+
+      form.submit();
+    });
+  });
+</script>

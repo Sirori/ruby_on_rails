@@ -1,0 +1,10 @@
+<div class="container mx-auto p-4">
+  <h2 class="text-2xl font-bold mb-4">Post 상세 페이지</h2>
+  <div class="bg-white p-4 border rounded shadow">
+    <h3 class="text-xl font-semibold mb-2"><%= @post.title %></h3>
+    <p class="text-gray-700 mb-4"><%= @post.body %></p>
+    <%= link_to "목록으로", posts_path, class: "bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded" %>
+    <%= link_to "삭제", post_delete_path(@post), data: { turbo_method: :delete, turbo_confirm: "정말로 삭제하시겠습니까?" }, class: "bg-red-500 text-white hover:bg-red-600 font-bold font-white py-2 px-4 rounded" %>
+    <%= link_to "수정", edit_post_path(@post), class: "bg-blue-500 text-white hover:bg-blue-600 font-bold py-2 px-4 rounded" %>
+  </div>
+</div>
