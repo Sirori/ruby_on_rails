@@ -64,6 +64,6 @@ end
 
 gem "cssbundling-rails", "~> 1.4"
 
-gem "solargraph", "~> 0.54.5"
+gem "solargraph", "~> 0.57.0"
 
 gem "devise", "~> 4.9"
